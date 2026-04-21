@@ -1,3 +1,7 @@
+# final lab practical-
+    # kaggle link-https://www.kaggle.com/code/harshitagadwe/notebook62d0926536
+
+
 """
 Autoencoder on Fashion MNIST Dataset
 -----------------------------------
